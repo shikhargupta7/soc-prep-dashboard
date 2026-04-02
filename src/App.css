@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  background: #0b1220;
+  color: #00ffcc;
+  font-family: monospace;
+}
+
+.container {
+  padding: 20px;
+}
+
+h1 {
+  color: #00ffcc;
+}
+
+button {
+  background: black;
+  color: #00ffcc;
+  border: 1px solid #00ffcc;
+  padding: 8px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+input {
+  padding: 5px;
+  margin: 5px;
+}
